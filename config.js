@@ -1,0 +1,1 @@
+const API_URL = "https://script.google.com/macros/s/AKfycbw-WnHZlhmgBdo4J0e1XDybBQPiQOKBwOtR4w5yBE-xdZZ85T_DbsS9mzJh87S0ER9J/exec";
